@@ -1,0 +1,132 @@
+:root {
+  --bg-color: #050505;
+  --text-color: #ffffff;
+  --accent-color: #00ffff;
+  --font-main: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+  overscroll-behavior: none;
+}
+
+canvas {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 100vw;
+  max-height: 100vh;
+  z-index: -1;
+  object-fit: contain;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  mix-blend-mode: difference;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.05em;
+}
+
+.logo span {
+  color: var(--accent-color);
+}
+
+.btn-nav {
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.btn-nav:hover {
+  border-color: var(--accent-color);
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  /* Ensure sections have height for scrolling */
+}
+
+.hero-content h1 {
+  font-size: 8vw;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  margin-bottom: 1rem;
+  background: linear-gradient(to bottom, #fff, #888);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  color: #888;
+  font-weight: 300;
+}
+
+.text-overlay {
+  opacity: 0; /* Hidden by default, animated by GSAP */
+  transform: translateY(20px);
+}
+
+.text-overlay h2 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.text-overlay p {
+  font-size: 1.2rem;
+  color: #aaa;
+}
+
+.feature-callout {
+  height: 50vh; /* Shorter sections for features */
+  opacity: 0;
+}
+
+.feature-callout h3 {
+  font-size: 3rem;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.final-hero h2 {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+}
+
+/* Spacer to allow scrolling */
+main {
+  position: relative;
+  z-index: 10;
+}
